@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050816">
+
+    <title>Christmas Tree</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="loading">
+        <div class="loader"></div>
+        <p>Menyiapkan keajaiban Natal...</p>
+    </div>
+
+    <main>
+
+        <header class="topbar">
+            <div class="brand">✦ CHRISTMAS <span>MAGIC</span></div>
+            <div class="hint">CHRISMAS MAGIC</div>
+        </header>
+
+        <section class="hero">
+
+            <div class="eyebrow">Something for you</div>
+
+            <h1>
+                Merry<br>
+                <em>Christmas</em>
+            </h1>
+
+            <p class="subtitle">
+                Hi Nicholas, coba tekan pohon Natal nya
+            </p>
+
+            <div class="rule"></div>
+
+            <p class="small-note">
+                For my best friend
+            </p>
+
+        </section>
+
+        <div id="scene"></div>
+
+        <div class="bottom">
+
+            <div class="music-note">
+                ✧ FOR · YOU · NIC ✧
+            </div>
+
+            <button id="toggleSnow">
+                Salju: ON
+            </button>
+
+            <button id="toggleSpin">
+                Putaran: ON
+            </button>
+
+        </div>
+
+        <div class="signature">
+            MADE WITH CHRISMAS MAGIC
+        </div>
+
+    </main>
+
+    <!-- POPUP KEJUTAN -->
+    <div id="lovePopup" class="love-popup">
+
+        <div class="popup-content">
+
+            <div class="heart">🎁</div>
+
+            <div class="popup-eyebrow">
+                For my bestfriend
+            </div>
+
+            <h2>Thanks Nicho</h2>
+
+            <p>
+                Thanks nicho sudah jadi temen yang baik selama aku di pra remaja, semoga tahun depan kita masih bisa ketemu lagi di kesempatan lain
+            </p>
+            <P>
+                +62 895-0855-1377
+            </P>
+
+            <button id="closePopup">
+                Tutup
+            </button>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
